@@ -1,0 +1,6 @@
+INVITACIÓN PRIMERA COMUNIÓN - Samuel & Emmanuel
+Contenido: index.html, song.mp3, og-image.jpg (1200x630), carpeta img/.
+Subir a Vercel/Netlify tal cual (sitio estático, sin build).
+Después de publicar, en index.html reemplaza TU-DOMINIO.vercel.app por tu dominio real
+(etiquetas og:url, og:image y twitter:image) para que WhatsApp muestre la vista previa.
+Datos de ejemplo a cambiar: nombres, lugares, fecha (variable T en el script), WhatsApp (573001234567).
